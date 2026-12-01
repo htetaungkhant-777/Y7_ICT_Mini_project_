@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Webpage</title>
+<link rel="icon" type="image/png" href="Images/Screenshot 2026-11-02 204209 1.png">
+<style>
+header img{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+margin: 20px;
+text-align: left;
+}
+ 
+img:hover{
+transform: scale(1.03);
+transition: 0.3s;
+box-shadow: 0 0 15px black;
+border: 5px solid orange;
+}
+img {
+width: 200px;
+height: 200px;
+}
+header {
+display: flex;
+justify-content: space-between;
+padding: 10px;
+background: linear-gradient(gold, green, red);
+}
+header nav{
+width: 55%;
+margin: 20px;
+padding: 10px;
+text-align: right;
+font-family: Arial, Helvetica, sans-serif;
+ 
+}
+nav a{
+text-decoration: none;
+padding: 20px;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+}
+header h1{
+color: white;
+font-size: 30px;
+margin: 70px;
+padding: 5px;
+text-shadow: 3px 5px 10px 5px whitesmoke;
+font-family: Arial, Helvetica, sans-serif;
+text-align: ;
+width: 40%;
+ 
+}
+section {
+display: flex;
+}
+article {
+width: 70%;
+}
+aside {
+width: 30%;
+}
+article, aside, details, .card{
+padding: 5px;
+background: linear-gradient(yellow, goldenrod);
+margin: 10px;
+border-radius: 10px;
+}
+ 
+aside ol {
+list-style-type: none;
+}
+h1, caption{
+text-align: center;
+}
+ 
+article:hover, aside:hover, .card:hover, details:hover{
+box-shadow:  5px 3px 5px 3px darkgoldenrod;
+transform: scale(1.025);
+transition: 0.5s;
+}
+footer{
+background: linear-gradient(yellow, goldenrod);
+padding: 15px;
+border-radius: 10px;
+color: rgb(252, 253, 254);
+font-size: small;
+text-align: center;
+}
+details p{
+font-size: 15px;
+}
+ 
+</style>
+</head>
+<body style="background-color: palegoldenrod;">
+<header>
+<img src="Images/logo.png" alt="logo" style="width: 100px; height: 100px; border-radius: 50%">
+<h1>About our Team</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="abt_us.html">About Us</a>
+<a href="contact_us.html">Contact Us</a>
+</nav>
+</header>
+<main>
+<section>
+<figure class="card">
+<img src="Images/Nyan Htet Zaw 1.png" alt="Nyan Htet Zaw" style="width: 240px; height: ;">
+<figcaption>Nyan Htet Zaw</figcaption>
+</figure>
+<figure class="card">
+<img src="Images/mmt.jfif" alt="Myat Min Tun" style="width: 150px;">
+<figcaption>Myat Min Tun</figcaption>
+</figure>
+<figure class="card">
+<img src="Images/hak.png" alt="Me" style="width: 240px;">
+<figcaption>Htet Aung Khant</figcaption>
+</figure>
+<br>
+<figure class="card">
+<img src="Images/pretty bmt.png" alt="#" style="width: 250px;">
+<figcaption>Bhone Myat Thar</figcaption>
+</figure>
+<br>
+<figure class="card">
+<img src="Images/ntt 1.png" alt="ntt" style="width: 230px;">
+<figcaption>Nyan Thuta</figcaption>
+</figure>
+</section>
+<section>
+<details>
+<summary>Click to see more about our team members!</summary>
+<pre>
+<p>
+Nyan Htet Zaw
+ 
+Nyan Htet Zaw is reponsible for building the "home" page.
+---
+Myat Min Tun
+---
+Myat Min Tun is responsible for building the "products" page.
+---
+Htet Aung Khant
+---
+Htet Aung Khant is responsible for building the "about us" page.
+---
+Bhone Myat Thar
+---
+Bhone Myat Thar is responsible for building the "History of the Myanmar foods" page.
+---
+Nyan Thuta
+---
+Nyan Thuta is responsible for building the "Contact us" page.
+</p>
+</pre>
+</details>
+</main>
+ 
+<footer>
+<p>Copyright &copy;  2026 All rights reserved</p>
+</footer>
+</body>
+</html>
+ 

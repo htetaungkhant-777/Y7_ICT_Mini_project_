@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<style>
+                form{
+            box-shadow:  5px 3px 5px 3px darkgoldenrod;
+            transform: scale(1.025);
+            transition: 0.5s;
+        }
+                 img:hover{
+            transform: scale(1.03);
+            transition: 0.3s;
+            box-shadow: 0 0 15px black;
+            border: 5px solid orange;
+          }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: blanchedalmond;
+            margin: auto;
+            padding: auto;
+        }
+        header{
+            background: linear-gradient(gold, green, red );
+            display: flex;
+            height: 210px;
+            width: 1265px;
+        }
+        header h1 {
+            color: white;
+            font-size: 30px;
+            margin: 70px;
+            padding: 5px;
+            text-shadow: 3px 5px 10px 5px whitesmoke;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            width: 40%;
+        }
+              header img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 20px;
+            text-align: left;
+              }
+        form {
+            background-color: whitesmoke;
+            padding: 30px;
+            width: 350px;
+            margin: 40px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+        }
+        h2 {
+            text-align: center;
+            color: green;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 18px;
+            border: 1px solid gray;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: darkgreen;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: gray;
+        }
+        header nav{
+            width: 55%;
+            margin: 20px;
+            padding: 10px;
+            text-align: right;
+            font-family: Arial, Helvetica, sans-serif;
+            align-items: center;
+        }
+        nav a{
+            text-decoration: none;
+            padding: 20px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+         footer{
+            background: linear-gradient(yellow, goldenrod);
+            padding: 20px;
+            border-radius: 10px;
+            color: rgb(252, 253, 254);
+            font-size: small;
+            text-align: center;
+        }
+</style>
+<link rel="icon" type="image/png" href="Images/Screenshot 2026-11-02 204209 1.png">
+</head>
+<body>
+<header>
+<img src="Images/logo.png" alt="Logo_MyanTradFood">
+<h1>Traditional Food Of The Golden Land</h1>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="abt_us.html">About Us</a>
+    <a href="contact_us.html">Contact Us</a>
+</nav>
+</header>
+<form>
+<h2>Contact Us</h2>
+<label for="name">Enter Your Name:</label>
+<input type="text" id="name" name="name"
+        placeholder="Your name" required>
+<label for="email">Enter Email Address:</label>
+<input type="email" id="email" name="email"
+        placeholder="example@gmail.com" required>
+<label for="message">Your Message:</label>
+<textarea id="message" name="message"
+        placeholder="Write your message here..." required></textarea>
+<button type="submit">Send message</button>
+</form>
+<footer>
+<p>Copyright &copy; 2026 All rights reserved</p>
+</footer>
+</body>
+</html>
